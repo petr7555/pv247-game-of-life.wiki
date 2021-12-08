@@ -1,0 +1,1 @@
+![Class diagram](https://raw.githubusercontent.com/petr7555/pv247-game-of-life/master/doc/Class%20Diagram.png)
